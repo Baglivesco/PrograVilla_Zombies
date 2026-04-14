@@ -1,0 +1,7 @@
+Refugio_Inicial Hospital 15
+Refugio_Inicial Farmacia 2
+Farmacia Hospital 5
+Norte Zona_Infectada 1
+Zona_Infectada Sur 1
+Norte Sur 25
+Refugio_Inicial Norte 10
